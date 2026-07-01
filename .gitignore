@@ -1,0 +1,91 @@
+# ─────────────────────────────────────────────
+# 🔐 SECRETS – never commit these
+# ─────────────────────────────────────────────
+terraform/terraform.tfvars
+backend/.env
+*.env
+.env.*
+!.env.example          # keep the example template
+
+# ─────────────────────────────────────────────
+# Terraform
+# ─────────────────────────────────────────────
+**/.terraform/
+**/.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# ─────────────────────────────────────────────
+# Python / FastAPI
+# ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+backend/venv/
+backend/.venv/
+
+# Local SQLite database (dev only)
+backend/farmers.db
+*.db
+*.sqlite3
+
+# Uploaded files (served from S3 in production)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# ─────────────────────────────────────────────
+# Docker
+# ─────────────────────────────────────────────
+*.dockerignore.local
+
+# ─────────────────────────────────────────────
+# OS & Editor
+# ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+
+# JetBrains / PyCharm
+.idea/
+*.iml
+
+# ─────────────────────────────────────────────
+# Misc
+# ─────────────────────────────────────────────
+*.log
+*.bak
+*.swp
+*.tmp

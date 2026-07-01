@@ -1,0 +1,2 @@
+# This file keeps the uploads/ directory tracked by Git.
+# Actual uploaded files are stored in AWS S3 in production.
